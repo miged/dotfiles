@@ -1,0 +1,78 @@
+# Enable blur for every window
+[[window_rule]]
+blur = true
+blur_optimized = true
+
+[[window_rule]]
+match.is_only_window = true
+border_color_focused = "#333543"
+
+[[window_rule]]
+match.app_id = ["discord", "Obsidian", "nomacs", "zed", "code"]
+default_scrolling_extent = 0.6
+
+[[window_rule]]
+match.app_id = ["firefox", "floorp", "Unity"]
+default_scrolling_extent = 0.8
+
+[[window_rule]]
+match.title = ["^Friends List$"]
+default_scrolling_extent = 0.2
+
+
+[[window_rule]]
+match.app_id = ["floorp", "Kala Paint"]
+default_maximize_to_edges = true
+
+[[window_rule]]
+match.app_id = "steam_app_438100" # vrchat
+default_output = "DP-3"
+default_focused = false
+default_fullscreen = true
+
+[[window_rule]]
+match.app_id = ["mpv"]
+default_floating = true
+
+[[window_rule]]
+match.app_id = ["discord"]
+opacity = 0.92
+
+[[window_rule]]
+match.app_id = "luciole"
+default_floating_size = { width = 0.5, height = 0.8 }
+
+# Steam notification toasts
+[[window_rule]]
+match.title = "^notificationtoasts_.+_desktop"
+default_position = { x = 0, y = 0, anchor = "bottom_right" }
+default_focused = false
+default_pinned = true
+
+# Float common dialogs by title
+[[window_rule]]
+match.title = "^(Open File|Select|Choose a wallpaper|Open Folder|Save As|Library|Choose Where to Download|File Operation Progress|Rename|Copy Files|Move Files|Search Files|Open Files)"
+default_floating = true
+default_floating_size = { width = 0.5, height = 0.8 }
+
+# Noctalia share picker
+[[window_rule]]
+match.app_id = "^dev.noctalia.UmbrielSharePicker$"
+default_floating = true
+default_floating_size_px = { width = 800, height = 600 }
+
+[[layer_rule]]
+match.namespace = "^noctalia-(bar-[^\"]+|notification|dock|panel|attached-panel|osd|desktop-widget-[^\"]*)$"
+blur_optimized = false
+blur_popups = true
+
+# Scratchpad
+[[scratchpad]]
+name = "music"
+spawn_when_empty = "fooyin"
+hide_when_empty = true
+
+[[window_rule]]
+match.app_id = "fooyin"
+default_scratchpad = "music"
+default_floating_size = { width = 0.5, height = 0.95 }

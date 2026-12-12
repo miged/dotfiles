@@ -1,0 +1,71 @@
+[keybinds]
+
+# Apps
+"Mod+Space"     = { action = "spawn noctalia msg panel-toggle launcher", repeat = false }
+"Mod+Return"    = { action = "spawn kitty", repeat = false }
+"Mod+E"         = { action = "spawn luciole", repeat = false }
+"Mod+B"         = { action = "spawn flatpak run one.ablaze.floorp", repeat = false }
+"Mod+M"         = { action = "spawn fooyin", repeat = false }
+
+# Noctalia
+"Mod+Alt+L" = "spawn noctalia msg session lock"
+"Print" = "spawn noctalia msg screenshot-region"
+"Alt+Tab" = "spawn noctalia msg window-switcher"
+
+# Media and brightness
+"XF86AudioRaiseVolume"  = "spawn noctalia msg volume-up"
+"XF86AudioLowerVolume"  = "spawn noctalia msg volume-down"
+"Mod+XF86AudioMute"     = "spawn noctalia msg volume-mute"
+"XF86AudioPlay"         = "spawn playerctl play-pause"
+"XF86AudioNext"         = "spawn playerctl next"
+"XF86AudioPrev"         = "spawn playerctl prev"
+"XF86MonBrightnessUp"   = "spawn noctalia msg brightness-up"
+"XF86MonBrightnessDown" = "spawn noctalia msg brightness-down"
+
+"Mod+Tab" = "overview-toggle"
+"Mod+Q" = "window-close"
+"Mod+C" = "column-center"
+
+"Mod+Ctrl+Left" = "column-move-left"
+"Mod+Ctrl+Right" = "column-move-right"
+"Mod+Shift+Left" = "column-move-to-output-left"
+"Mod+Shift+Right" = "column-move-to-output-right"
+
+# Window Controls
+"Mod+Left" = "window-focus-left"
+"Mod+Right" = "window-focus-right"
+"Mod+Down" = "window-focus-down"
+"Mod+Up" = "window-focus-up"
+
+"Mod+V" = "window-toggle-floating"
+"Mod+P" = "window-toggle-pinned"
+"Mod+F" = "window-toggle-maximize-to-edges"
+"Mod+Ctrl+F" = "window-toggle-fullscreen"
+"Mod+Minus" = "window-modify-primary-extent -0.1"
+"Mod+Equal" = "window-modify-primary-extent +0.1"
+"Mod+BracketLeft" = "window-consume-or-expel-left"
+"Mod+BracketRight" = "window-consume-or-expel-right"
+
+# Workspaces
+"Mod+WheelUp" = "workspace-previous"
+"Mod+WheelDown" = "workspace-next"
+"Mod+Comma" = "workspace-previous"
+"Mod+Period" = "workspace-next"
+"Mod+Shift+Comma" = "window-move-to-workspace-previous"
+"Mod+Shift+Period" = "window-move-to-workspace-next"
+"Mod+Ctrl+Comma" = "workspace-move-up"
+"Mod+Ctrl+Period" = "workspace-move-down"
+"Mod+1" = "workspace-switch --index 1"
+"Mod+2" = "workspace-switch --index 2"
+"Mod+3" = "workspace-switch --index 3"
+"Mod+4" = "workspace-switch --index 4"
+"Mod+5" = "workspace-switch --index 5"
+"Mod+6" = "workspace-switch --index 6"
+"Mod+7" = "workspace-switch --index 7"
+"Mod+8" = "workspace-switch --index 8"
+"Mod+9" = "workspace-switch --index 9"
+
+"Mod+Alt+Space" = "scratchpad-toggle music"
+"Mod+Shift+Space" = "window-move-to-scratchpad music"
+"Mod+Ctrl+Space" = "window-restore-from-scratchpad music"
+"Mod+Ctrl+Tab" = "scratchpad-focus-next music"

@@ -1,21 +1,13 @@
 window-rule {
-    geometry-corner-radius 12
+    geometry-corner-radius 8
     clip-to-geometry true
     draw-border-with-background false
-    background-effect {
-        blur true
-    }
-}
-
-/-workspace "main" {
-    open-on-output "DP-2"
+    background-effect { blur true; }
 }
 
 window-rule {
     match is-floating=true
-    background-effect {
-        xray false
-    }
+    background-effect { xray false; }
 }
 
 window-rule {
@@ -25,10 +17,19 @@ window-rule {
     default-window-height { proportion 0.5; }
 }
 
+/-window-rule {
+    match app-id="Kala Paint"
+
+    open-maximized false
+    open-fullscreen false
+    open-maximized-to-edges false
+}
+
+
 window-rule {
     match app-id="Nautilis"
     match app-id="discord"
-    match app-id="obsidian"
+    match app-id="Obsidian"
     match app-id="nomacs"
     match app-id="zed"
     match app-id="code"
@@ -46,14 +47,19 @@ window-rule {
 }
 
 window-rule {
-    match app-id="steam_app_438100" //vrchat
-    open-on-output "DP-3"
-    open-focused false
+    match app-id="wivrn"
+    default-window-height { proportion 0.35; }
 }
 
 window-rule {
-    match app-id="wivrn"
-    default-window-height { proportion 0.4; }
+    match title="Friends List"
+    default-column-width { proportion 0.2; }
+}
+
+window-rule {
+    match app-id="steam_app_438100" //vrchat
+    open-on-output "DP-3"
+    open-focused false
 }
 
 window-rule {
@@ -62,16 +68,31 @@ window-rule {
     open-floating true
 }
 
+window-rule {
+    match app-id="mpv"
+    focus-ring { off; }
+}
+
+window-rule {
+    match app-id="discord"
+    //match app-id="dolphin"
+    opacity 0.92
+}
+
+window-rule {
+    match title="^notificationtoasts_.+_desktop"
+    open-focused false
+    default-floating-position x=0 y=0 relative-to="bottom-left"
+}
+
+
 // Layers
 layer-rule {
-    match namespace="^noctalia-overview*"
     match namespace="^noctalia-wallpaper*"
     place-within-backdrop true
 }
 
 layer-rule {
     match namespace="^noctalia"
-    background-effect {
-        xray false
-    }
+    background-effect { xray false; }
 }

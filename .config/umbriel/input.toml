@@ -1,0 +1,15 @@
+[input]
+middle_click_paste = false
+
+[input.mouse]
+sensitivity = 0.0   # pointer speed, -1.0 to 1.0
+
+[input.cursor]
+theme = "breeze_cursors"
+
+[input.tablet]
+map_to_focused_output = true
+
+[input.focus]
+follows_mouse = "sloppy"
+follows_mouse_max_scroll = 0.4
