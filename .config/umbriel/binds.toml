@@ -23,6 +23,7 @@
 "XF86MonBrightnessDown" = "spawn noctalia msg brightness-down"
 
 "Mod+Tab" = "overview-toggle"
+"Mod+Ctrl+Tab" = "overview-toggle spread"
 "Mod+Q" = "window-close"
 "Mod+C" = "column-center"
 
@@ -68,4 +69,4 @@
 "Mod+Alt+Space" = "scratchpad-toggle music"
 "Mod+Shift+Space" = "window-move-to-scratchpad music"
 "Mod+Ctrl+Space" = "window-restore-from-scratchpad music"
-"Mod+Ctrl+Tab" = "scratchpad-focus-next music"
+"Mod+Alt+Tab" = "scratchpad-focus-next music"

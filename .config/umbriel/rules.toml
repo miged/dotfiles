@@ -64,7 +64,6 @@ default_floating_size_px = { width = 800, height = 600 }
 [[layer_rule]]
 match.namespace = "^noctalia-(bar-[^\"]+|notification|dock|panel|attached-panel|osd|desktop-widget-[^\"]*)$"
 blur_optimized = false
-blur_popups = true
 
 # Scratchpad
 [[scratchpad]]

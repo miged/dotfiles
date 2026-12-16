@@ -32,6 +32,9 @@ unfocused = "#333543"
 shortcuts = false
 close_buttons = false
 
+[overview.spread]
+all_outputs = false
+
 # Layout
 [layout]
 mode = "scrolling"
